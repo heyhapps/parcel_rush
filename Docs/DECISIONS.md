@@ -8,7 +8,13 @@ The user clarified that Parcel Rush is intended only for Android and publication
 
 ## 2026-12-20: Begin with a feel good physics slice
 
-The original draft has an exciting core mechanic and a large list of later systems. The first playable will test one box and a front delivery before adding endless generation, many parcel types, changing roads, or business systems. This keeps early work focused on whether driving the van actually makes delivery fun.
+The original draft has an exciting core mechanic and a large list of later systems. The first playable tests one box and one roadside delivery before adding endless generation, many parcel types, changing roads, or business systems. This keeps early work focused on whether steering the pickup actually makes delivery fun.
+
+## 2026-12-20: Roadside platform is the first delivery
+
+The user chose a chase camera inspired by Subway Surfers and a city on both sides of the road. Deliveries belong beside shops, never in the driving lane. In the first proof, the pickup approaches a green platform on the left and steers right. The loose parcel slides left relative to the bed and lands on the platform. The shop, pickup, and platform use placeholder geometry. Obstacles, fuel, punctures, and other route systems come later.
+
+The first Unity physics test confirmed the parcel settles on the platform without an artificial launch force. The receiving trigger checks that the parcel is on the platform and moving slowly before declaring delivery. The temporary platform is generous so the core action can be judged before difficulty is tuned.
 
 ## 2026-12-20: Early misses are gentle
 

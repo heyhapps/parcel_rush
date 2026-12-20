@@ -1,10 +1,10 @@
 # Parcel Rush
 
-A cheerful, portrait mobile delivery game built in Unity. Drive an open-bed van and use braking and steering to guide loose parcels into receiving zones.
+A cheerful, portrait Android delivery game built in Unity. Drive an open-bed pickup and use steering to drop loose parcels onto roadside delivery platforms.
 
 ## Current goal
 
-Build and play-test the smallest version of the central idea: one van, one box, one road, and one generous front delivery zone. The cargo must move through Unity physics as the van brakes. After that feels good, add side deliveries and more parcel types.
+Play-test the first side delivery in `Assets/ParcelRush/Scenes/SideDeliveryProof.unity`: approach the green platform beside the left shop, then steer right so the box slides off the bed and lands on the platform. The scene uses placeholder geometry. Android is the release target.
 
 ## Project
 
