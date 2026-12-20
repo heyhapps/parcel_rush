@@ -1,0 +1,643 @@
+PARCEL RUSH — Game Design Document
+
+1. Game Overview
+
+Working Title: Parcel Rush
+Genre: Hyper-Casual, Physics-Based Arcade, Delivery Simulation
+Platform: Android and iOS
+Orientation: Portrait (9:16)
+Visual Style: Colorful Stylized 3D
+Game Mode: Endless
+Target Audience: Children and casual gamers
+Game Engine: Unity 3D
+Connectivity: Offline
+
+Tagline: Drive. Brake. Deliver.
+
+2. What Is the Game?
+
+Parcel Rush is a physics-based delivery game where players operate a small delivery vehicle carrying different types of parcels.
+
+Unlike traditional delivery games, players do not need to stop the vehicle and manually unload packages. Instead, they use the vehicle's acceleration, braking, and steering movements to transfer parcels into designated delivery containers.
+
+The gameplay is driven by real-world physics principles, including inertia, momentum, gravity, friction, rotation, and collisions.
+
+The game combines simple controls, satisfying physics interactions, colorful environments, endless gameplay, and lightweight business progression.
+
+3. Game Story
+
+The player starts a small parcel delivery service with a single delivery vehicle.
+
+People across different towns order gifts, toys, food packages, sports equipment, and other products. The player's responsibility is to collect these packages and deliver them to their respective destinations.
+
+Every successful delivery generates income and helps the player grow their delivery business.
+
+The story progresses through the player's journey from operating a small delivery vehicle to becoming a successful delivery service owner.
+
+The game does not require complex characters, dialogues, or cinematic cutscenes. Business growth and exploration provide the sense of progression.
+
+4. Main Game Objective
+
+The primary objective is to deliver as many parcels as possible without losing or damaging them.
+
+Players must:
+
+- Collect parcels from loading stations.
+- Transport parcels safely.
+- Control the vehicle's speed and direction.
+- Use inertia and momentum to unload parcels.
+- Deliver parcels into designated containers.
+- Avoid unnecessary cargo loss.
+- Earn money through successful deliveries.
+- Achieve higher scores.
+- Unlock vehicles and new environments.
+
+5. Unique Selling Point
+
+The main uniqueness of Parcel Rush is its movement-based delivery mechanic.
+
+Players do not directly control the parcels. They control the vehicle to influence the movement of the parcels.
+
+Every acceleration, braking action, and steering movement affects the cargo through physics.
+
+The same controls can produce different results depending on vehicle speed, parcel weight, shape, friction, road conditions, and collision interactions.
+
+This creates a gameplay experience that is easy to understand but challenging to master.
+
+6. Core Gameplay Loop
+
+1. Approach a loading station.
+2. Automatically load parcels onto the vehicle.
+3. Automatically accelerate and travel forward.
+4. Identify the upcoming delivery destination.
+5. Adjust the vehicle's direction and speed.
+6. Apply braking or steering movements.
+7. Parcels naturally slide, roll, or tumble out of the vehicle.
+8. Successfully deliver parcels into the receiving container.
+9. Receive earnings and score based on delivery performance.
+10. Continue to the next loading station.
+11. Repeat with gradually increasing difficulty.
+
+The gameplay remains continuous without unnecessary loading screens between deliveries.
+
+7. Game Mode — Endless Delivery
+
+The primary game mode is endless delivery.
+
+The vehicle continuously travels through an expanding environment containing loading stations, delivery destinations, road obstacles, and different road conditions.
+
+There is no traditional finish line.
+
+As players progress:
+
+- Vehicle cruising speed gradually increases.
+- Delivery containers become smaller.
+- Parcel types become more challenging.
+- Road conditions change.
+- Delivery arrangements become more complex.
+- New environments appear.
+
+The objective is to survive as long as possible, complete more deliveries, earn money, and achieve a higher personal best.
+
+Checkpoints provide small progression milestones within each endless run.
+
+8. Vehicle Design
+
+The player controls a compact delivery vehicle with a specially designed open cargo platform.
+
+The vehicle should have:
+
+- A recognizable and attractive appearance.
+- An open cargo bed.
+- Low cargo retention edges.
+- Unobstructed unloading paths toward the front and sides.
+- Visible wheels and suspension.
+- Functional brake lights.
+- Responsive steering.
+- Subtle body movement during acceleration and braking.
+
+The cargo platform must allow parcels to move freely according to physics.
+
+Parcels must not be permanently attached to the vehicle during gameplay.
+
+The vehicle should have enough stability to make controlling the parcels enjoyable rather than frustrating.
+
+9. Player Controls
+
+The controls must be simple, responsive, and suitable for portrait mobile gameplay.
+
+9.1 Automatic Acceleration
+
+The vehicle automatically accelerates when the player starts the game.
+
+There is no separate accelerator button.
+
+The vehicle accelerates until it reaches its configured cruising speed and maintains that speed under normal road conditions.
+
+After braking, the vehicle automatically accelerates again when the brake pedal is released.
+
+9.2 Steering
+
+The player drags their finger horizontally across the gameplay area.
+
+- Drag left to steer the vehicle left.
+- Drag right to steer the vehicle right.
+- Small movements produce gentle steering.
+- Larger movements produce sharper steering.
+- Release the steering input to gradually straighten the vehicle.
+
+Steering must feel smooth and physically responsive.
+
+9.3 Brake Pedal
+
+A dedicated brake pedal button is positioned at the bottom center of the screen.
+
+The brake pedal operates according to the duration of the player's input.
+
+Player Input| Vehicle Behaviour
+Quick tap and release| Small speed reduction
+Repeated taps| Multiple short braking pulses
+Short hold| Significant speed reduction
+Long hold| Vehicle gradually comes to a complete stop
+Release| Automatic acceleration resumes
+
+The braking system applies continuous braking force while the pedal is pressed.
+
+The duration of braking determines how much the vehicle slows down.
+
+9.4 Combined Controls
+
+Players can steer and brake simultaneously using multi-touch controls.
+
+Combining steering and braking allows players to manipulate parcel movement diagonally and perform more advanced deliveries.
+
+9.5 Control Summary
+
+- Automatic acceleration.
+- Horizontal drag steering.
+- Dedicated brake pedal.
+- Variable braking duration.
+- Simultaneous steering and braking.
+- No manual accelerator.
+- No reverse gear.
+- No direct parcel control.
+
+10. Vehicle Speed System
+
+The vehicle has a controlled maximum cruising speed.
+
+The speed system includes:
+
+- Gradual acceleration.
+- Maximum cruising speed.
+- Manual braking.
+- Natural deceleration.
+- Automatic acceleration after braking.
+- Surface-dependent traction.
+- Speed changes caused by slopes and collisions.
+
+Automatic speed reduction is permitted at loading stations to ensure reliable cargo loading.
+
+However, the vehicle should not automatically slow down before normal delivery destinations, as braking timing is an important part of the player's skill.
+
+11. Delivery Mechanics
+
+The game features three primary delivery directions.
+
+11.1 Front Delivery
+
+A receiving container is positioned ahead of the vehicle.
+
+When the player applies the brake, the vehicle slows down, but the parcels tend to maintain their previous forward motion due to inertia.
+
+The parcels slide or roll forward and fall into the receiving container.
+
+Front delivery containers can be recessed below the road or positioned between supporting wheel tracks, allowing the vehicle to continue without colliding with them.
+
+11.2 Left-Side Delivery
+
+A receiving container is positioned on the left side of the road.
+
+The player steers sharply toward the right at the appropriate moment.
+
+The parcels tend to continue along their previous path, moving toward the left relative to the turning vehicle.
+
+The parcels leave the cargo platform and fall into the left receiving container.
+
+11.3 Right-Side Delivery
+
+A receiving container is positioned on the right side of the road.
+
+The player steers sharply toward the left at the appropriate moment.
+
+The parcels move toward the right relative to the turning vehicle and fall into the receiving container.
+
+11.4 Diagonal Delivery
+
+Advanced delivery arrangements may require players to combine steering and braking.
+
+The combined movement creates forward and lateral cargo displacement, allowing parcels to enter diagonally positioned delivery containers.
+
+11.5 Delivery Timing
+
+The player must judge:
+
+- Vehicle speed.
+- Distance to the destination.
+- Braking duration.
+- Steering intensity.
+- Parcel movement.
+- Container position.
+- Road conditions.
+
+Braking or steering too early or too late may cause parcels to miss the destination.
+
+12. Real-World Physics
+
+Physics is the foundation of the gameplay, not just a visual effect.
+
+12.1 Inertia
+
+Objects tend to maintain their state of motion unless acted upon by an external force.
+
+When the vehicle brakes suddenly, the parcels tend to continue moving forward.
+
+When the vehicle accelerates, the parcels may move backward relative to the vehicle.
+
+When the vehicle turns, the parcels tend to continue along their previous direction of travel.
+
+12.2 Momentum
+
+Momentum depends on the mass and velocity of an object.
+
+Momentum = Mass × Velocity
+
+Heavier parcels traveling at the same speed have greater momentum and may create stronger collision impacts.
+
+Momentum influences cargo interactions and delivery outcomes.
+
+12.3 Gravity
+
+Gravity determines how parcels fall after leaving the vehicle.
+
+Delivery containers are positioned to allow parcels to fall naturally into them.
+
+Gravity also influences cargo movement on slopes, ramps, and uneven surfaces.
+
+12.4 Friction
+
+Different materials have different friction properties.
+
+A smooth plastic package may slide more easily than a rough cardboard box.
+
+Friction affects how much acceleration or braking is required to move a parcel.
+
+12.5 Restitution and Bounciness
+
+Different parcels react differently when they collide with surfaces.
+
+Rubber and certain plastic packages may bounce, while cardboard boxes and soft packages have lower bounciness.
+
+12.6 Angular Motion
+
+Parcels may roll, rotate, spin, or tumble depending on their shapes and collision interactions.
+
+Cylindrical packages roll differently from rectangular boxes.
+
+12.7 Centre of Mass
+
+Parcel weight distribution influences stability and tumbling behaviour.
+
+Uneven cargo loading may affect vehicle handling and cargo movement.
+
+12.8 Traction
+
+Road surfaces affect vehicle grip, steering response, and braking distance.
+
+Normal roads, wet roads, ice, and rough surfaces create different handling conditions.
+
+12.9 Collision Physics
+
+Parcels interact with each other, the vehicle, road surfaces, obstacles, and delivery containers.
+
+These interactions create dynamic and unpredictable but physically understandable gameplay outcomes.
+
+12.10 Physics Design Rules
+
+- No artificial parcel-launching force during normal deliveries.
+- No predefined parcel flight animations.
+- No permanently attached cargo during driving.
+- Parcel movement must result from vehicle movement and physical interactions.
+- Heavier objects must not artificially fall faster due to their mass.
+- Physics parameters can be tuned for enjoyable arcade gameplay while preserving realistic behaviour.
+
+13. Parcel Types
+
+Different parcel shapes and materials create gameplay variety.
+
+Parcel Type| Physical Behaviour
+Cardboard box| Slides and tumbles
+Cylindrical package| Rolls depending on orientation
+Spherical package| Rolls easily and may bounce
+Wooden crate| Greater mass and collision impact
+Fragile package| Sensitive to strong collisions
+Padded package| Low bounce and soft impact
+Plastic container| Smooth surface and lower friction
+Gift box| Different sizes and weight distributions
+
+Each parcel can have individual properties, including:
+
+- Mass.
+- Size.
+- Shape.
+- Static friction.
+- Dynamic friction.
+- Bounciness.
+- Centre of mass.
+- Damage resistance.
+
+The player must adapt their delivery technique according to the cargo being transported.
+
+14. Loading Stations
+
+Loading stations supply new parcels throughout the endless journey.
+
+When the vehicle approaches a loading station:
+
+1. The vehicle automatically reduces its speed.
+2. A loading mechanism transfers parcels into the cargo bed.
+3. Parcels settle naturally inside the vehicle.
+4. The vehicle resumes automatic acceleration.
+5. The next delivery destination becomes visible.
+
+Loading stations may provide different parcel types as the difficulty increases.
+
+Remaining cargo from the previous delivery can be collected by a station recovery mechanism before a new load is supplied.
+
+15. Delivery Destinations
+
+Each delivery has a meaningful destination connected to the game world.
+
+Destination| Example Packages
+Residential house| Gifts and everyday parcels
+Toy shop| Toys and building blocks
+School| Books and stationery
+Sports shop| Balls and sports equipment
+Bakery| Packaged food products
+Supermarket| General supplies
+Post office| Bulk parcels
+Shopping centre| Mixed packages
+
+Each destination features a designated parcel receiving container, collection chute, or loading dock.
+
+Successful deliveries should trigger satisfying visual and audio feedback.
+
+16. Delivery Container Types
+
+Different container designs increase gameplay variety.
+
+- Wide containers for beginner deliveries.
+- Narrow containers requiring precise timing.
+- Left-side and right-side containers.
+- Front-facing recessed containers.
+- Moving containers.
+- Containers with opening and closing lids.
+- Containers positioned at different heights.
+- Multiple-container delivery arrangements.
+
+Advanced container types can be introduced gradually rather than overwhelming new players.
+
+17. Road Conditions and Obstacles
+
+The environment should influence gameplay through physical interactions.
+
+Normal Roads
+
+Standard traction and predictable vehicle handling.
+
+Wet Roads
+
+Reduced traction and slightly increased braking distance.
+
+Ice Roads
+
+Low traction, sliding movement, and challenging steering.
+
+Speed Bumps
+
+Cause vehicle suspension movement and cargo displacement.
+
+Downhill Roads
+
+Increase vehicle speed through gravity.
+
+Uphill Roads
+
+Reduce acceleration and vehicle speed.
+
+Ramps
+
+Allow the vehicle and cargo to become airborne.
+
+Sharp Curves
+
+Create lateral cargo movement and require careful steering.
+
+Rough Roads
+
+Cause cargo vibration and instability.
+
+Boost Pads
+
+Temporarily increase vehicle speed, creating different momentum-based delivery opportunities.
+
+These features should be introduced progressively.
+
+18. Scoring System
+
+The scoring system rewards successful and accurate deliveries.
+
+Example scoring rules:
+
+- Each successfully delivered parcel: +100 points.
+- Complete delivery bonus: +500 points.
+- Consecutive successful deliveries: Combo multiplier.
+- Damaged parcels: Reduced reward.
+- Lost parcels: No delivery reward.
+
+For example, if the vehicle carries 10 parcels and successfully delivers 8, the player receives 800 base points.
+
+Perfect deliveries receive additional bonuses.
+
+All scoring values are initial balancing proposals and may be adjusted after gameplay testing.
+
+19. Success and Failure Conditions
+
+Each delivery zone has a minimum delivery requirement.
+
+Example:
+
+- Total parcels loaded: 10.
+- Minimum required delivery: 6.
+- Delivering 10 parcels earns a perfect delivery.
+- Delivering fewer than 6 counts as a failed delivery.
+
+The player starts each endless run with three chances.
+
+Each failed delivery consumes one chance.
+
+The game ends when all three chances are lost.
+
+Vehicle collisions and cargo loss should affect delivery performance without making the game unnecessarily frustrating.
+
+Difficulty and failure conditions should be balanced for younger players.
+
+20. Checkpoint System
+
+The endless mode includes periodic checkpoints.
+
+For example, every five successful deliveries can complete one checkpoint.
+
+Checkpoints may introduce:
+
+- New parcel types.
+- New environmental scenery.
+- Increased cruising speed.
+- Different delivery containers.
+- New road conditions.
+- Additional challenges.
+
+Checkpoints provide a sense of achievement without interrupting the endless gameplay.
+
+21. Difficulty Progression
+
+Stage| Gameplay Difficulty
+Beginner| Low speed, basic parcels, wide front containers
+Easy| Left and right deliveries
+Medium| Mixed parcel types and smaller containers
+Hard| Moving containers and slippery roads
+Advanced| Ramps, curves, and combined controls
+Expert| Complex delivery arrangements and faster gameplay
+
+Difficulty should increase gradually with the player's progress.
+
+Procedural generation must only create physically achievable delivery arrangements.
+
+22. Business Progression
+
+The business system should remain lightweight and easy to understand.
+
+The player starts with a basic delivery vehicle and earns money through successful deliveries.
+
+The earned money can be used to:
+
+- Unlock new vehicles.
+- Purchase vehicle skins.
+- Customize vehicle colors.
+- Unlock new delivery areas.
+- Access additional gameplay content.
+
+The initial version does not require complicated inventory systems, employee management, factories, or financial management.
+
+Business progression loop:
+
+Deliver parcels → Earn money → Upgrade or customize the vehicle → Unlock new areas → Continue delivering.
+
+The player's delivery business grows naturally through gameplay.
+
+23. Future Management Expansion
+
+The game can support additional business management features in future updates.
+
+Potential features include:
+
+- A personal delivery depot.
+- Multiple delivery vehicles.
+- Additional customer contracts.
+- Hireable drivers.
+- Automated deliveries.
+- Simple warehouse management.
+- Business expansion into new towns.
+- Passive income from owned vehicles.
+
+These features are optional future expansions and must not replace the core physics-based delivery gameplay.
+
+24. World and Environment Design
+
+The game takes place in a colorful miniature world.
+
+Potential environments include:
+
+- Small village.
+- Suburban town.
+- Modern city.
+- Beach town.
+- Mountain town.
+- Snow town.
+- Industrial area.
+- Shopping district.
+- Holiday-themed town.
+
+Every environment should have its own road textures, buildings, decorations, lighting, and physical challenges.
+
+The world should feel alive without requiring complicated character animations or artificial intelligence systems.
+
+25. Visual Style
+
+The game should use premium, colorful, stylized 3D graphics.
+
+Visual direction:
+
+- Clean and attractive miniature environments.
+- Rounded and recognizable objects.
+- Bright but balanced colors.
+- Soft shadows.
+- Matte or lightly reflective materials.
+- Smooth animations.
+- Clear silhouettes.
+- Minimal visual clutter.
+- Child-friendly presentation.
+
+The visual design should follow the simplicity of successful hyper-casual mobile games while maintaining its own recognizable identity.
+
+26. Camera System
+
+The gameplay uses a portrait-oriented, angled top-down camera.
+
+The camera follows the delivery vehicle continuously.
+
+Camera requirements:
+
+- Clear visibility of the cargo bed.
+- Sufficient forward visibility.
+- Clear visibility of left and right delivery destinations.
+- Smooth vehicle tracking.
+- Minimal camera shake.
+- Consistent viewing angle.
+- No unnecessary zooming during normal gameplay.
+
+Players must always be able to understand vehicle position, cargo movement, and upcoming delivery opportunities.
+
+27. Gameplay User Interface
+
+The gameplay HUD should be minimal.
+
+Top Section
+
+- Pause button.
+- Current score.
+- Remaining delivery chances.
+- Current delivery progress or earnings.
+
+Middle Section
+
+- Delivery vehicle.
+- Cargo.
+- Road.
+- Upcoming delivery destinations.
+- Obstac
+
+
+
+
+
